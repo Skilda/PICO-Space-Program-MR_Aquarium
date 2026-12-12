@@ -4,6 +4,7 @@
   "type": "module",
   "displayName": "Android JNI",
   "description": "AndroidJNI module allows you to call Java code. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.AndroidJNIModule.html",
-  "icon": null,
-  "dependencies": {}
+  "dependencies": {
+    "com.unity.modules.jsonserialize": "1.0.0"
+  }
 }

@@ -4,6 +4,5 @@
   "type": "module",
   "displayName": "Accessibility",
   "description": "The Accessibility module includes APIs and tools that facilitate the development of accessible user experiences in Unity. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.AccessibilityModule.html",
-  "icon": null,
   "dependencies": {}
 }

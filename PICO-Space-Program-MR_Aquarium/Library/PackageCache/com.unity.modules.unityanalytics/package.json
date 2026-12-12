@@ -4,7 +4,6 @@
   "type": "module",
   "displayName": "Unity Analytics",
   "description": "",
-  "icon": null,
   "dependencies": {
     "com.unity.modules.unitywebrequest": "1.0.0",
     "com.unity.modules.jsonserialize": "1.0.0"

@@ -58,5 +58,5 @@ MonoBehaviour:
   validationETFREnabled: 0
   portalInited: 1
   isDataCollectionDisabled: 0
-  portalFirstSelected: 0
+  portalFirstSelected: 3
   isSpatialAdapter: 1

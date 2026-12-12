@@ -12,4 +12,4 @@ EditorBuildSettings:
     ByteDance.PICO.XR.Settings: {fileID: 11400000, guid: d72db777ee8aaad46a4d3f57b52ac4f3, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
     com.unity.xr.management.loader_settings: {fileID: 11400000, guid: a8d5b899a0fb0e746958fd78db8f6dae, type: 2}
-  m_UseUCBPForAssetBundles: 0
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 8fa97907a92364f4abc71f2471843150, type: 2}

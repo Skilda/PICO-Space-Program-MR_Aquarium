@@ -6,6 +6,8 @@ UnityEngine
 Experimental
 Rendering
 RenderGraphModule
+RenderGraphContext
+RenderGraphBuilder
 IBaseRenderGraphBuilder
 IComputeRenderGraphBuilder
 IUnsafeRenderGraphBuilder
@@ -14,14 +16,12 @@ IRenderGraphRecorder
 DepthAccess
 AccessFlags
 InternalRenderGraphContext
-RenderGraphContext
 RasterGraphContext
 ComputeGraphContext
 UnsafeGraphContext
 RenderGraphParameters
 BaseRenderFunc<,>
 RenderGraphProfilingScope
-RenderGraphBuilder
 RenderGraphDefaultResources
 RayTracingAccelerationStructureHandle
 RayTracingAccelerationStructureDesc

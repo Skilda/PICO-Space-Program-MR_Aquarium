@@ -136,3 +136,13 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+PICO-Space-Program-MR_Aquarium/Library/ArtifactDB
+
+# Unity generated folders inside the project subfolder (root-anchored rules above don't match here)
+PICO-Space-Program-MR_Aquarium/[Ll]ibrary/
+PICO-Space-Program-MR_Aquarium/[Tt]emp/
+PICO-Space-Program-MR_Aquarium/[Oo]bj/
+PICO-Space-Program-MR_Aquarium/[Bb]uild/
+PICO-Space-Program-MR_Aquarium/[Bb]uilds/
+PICO-Space-Program-MR_Aquarium/[Ll]ogs/
+PICO-Space-Program-MR_Aquarium/[Uu]ser[Ss]ettings/
