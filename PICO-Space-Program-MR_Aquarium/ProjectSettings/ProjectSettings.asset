@@ -833,7 +833,7 @@ PlayerSettings:
   webEnableSubmoduleStrippingCompatibility: 0
   webProgressiveAssetLoading: 0
   scriptingDefineSymbols:
-    Android: PICO_SPATIALIZER
+    Android: PICO_SPATIALIZER;ENABLE_PICO_XR_SDK
     Standalone: PICO_SPATIALIZER;ENABLE_PICO_XR_SDK
   additionalCompilerArguments: {}
   platformArchitecture: {}
