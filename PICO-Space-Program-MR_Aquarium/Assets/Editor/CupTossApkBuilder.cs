@@ -10,8 +10,9 @@ using UnityEngine;
 /// </summary>
 public static class CupTossApkBuilder
 {
-    private const string OutputPath = "E:\\SpaceProgram\\builds\\CupToss.apk";
+    private const string OutputPath = @"C:\Projets\Build_PICO-Space-Program-MR_Aquarium\CupToss.apk";
 
+    [MenuItem("CupToss/Build APK")]
     public static void BuildApk()
     {
         EditorUserBuildSettings.SwitchActiveBuildTarget(BuildTargetGroup.Android, BuildTarget.Android);
